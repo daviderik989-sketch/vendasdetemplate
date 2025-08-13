@@ -1,0 +1,49 @@
+[debug] [2025-08-13T22:27:19.982Z] ----------------------------------------------------------------------
+[debug] [2025-08-13T22:27:19.984Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\david\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-08-13T22:27:19.985Z] CLI Version:   14.12.0
+[debug] [2025-08-13T22:27:19.985Z] Platform:      win32
+[debug] [2025-08-13T22:27:19.985Z] Node Version:  v22.18.0
+[debug] [2025-08-13T22:27:19.985Z] Time:          Wed Aug 13 2025 19:27:19 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-08-13T22:27:19.985Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-13T22:27:20.170Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-13T22:27:20.170Z] > authorizing via signed-in user (daviderik078@gmail.com)
+[info] i  emulators: Starting emulators: hosting {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: hosting"}}
+[debug] [2025-08-13T22:27:20.198Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-08-13T22:27:20.198Z] [hosting] Hosting Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-08-13T22:27:20.199Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-08-13T22:27:20.203Z] [hub] writing locator at C:\Users\david\AppData\Local\Temp\hub-vendasdeproduto-2ab69.json
+[debug] [2025-08-13T22:27:20.222Z] Checked if tokens are valid: true, expires at: 1755126807959
+[debug] [2025-08-13T22:27:20.222Z] Checked if tokens are valid: true, expires at: 1755126807959
+[debug] [2025-08-13T22:27:20.223Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69/sites 
+[debug] [2025-08-13T22:27:21.327Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69/sites 200
+[debug] [2025-08-13T22:27:21.327Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69/sites {"sites":[{"name":"projects/vendasdeproduto-2ab69/sites/vendasdeproduto-2ab69","defaultUrl":"https://vendasdeproduto-2ab69.web.app","appId":"1:798297927002:web:6b0374e0a7bc8035345763","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-13T22:27:21.327Z] Checked if tokens are valid: true, expires at: 1755126807959
+[debug] [2025-08-13T22:27:21.327Z] Checked if tokens are valid: true, expires at: 1755126807959
+[debug] [2025-08-13T22:27:21.327Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69/webApps/1:798297927002:web:6b0374e0a7bc8035345763/config [none]
+[debug] [2025-08-13T22:27:22.134Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69/webApps/1:798297927002:web:6b0374e0a7bc8035345763/config 200
+[debug] [2025-08-13T22:27:22.134Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69/webApps/1:798297927002:web:6b0374e0a7bc8035345763/config {"projectId":"vendasdeproduto-2ab69","appId":"1:798297927002:web:6b0374e0a7bc8035345763","storageBucket":"vendasdeproduto-2ab69.firebasestorage.app","apiKey":"AIzaSyAoccMVgWBoBa9YuU7yw0GWFE66OUMjx2U","authDomain":"vendasdeproduto-2ab69.firebaseapp.com","messagingSenderId":"798297927002"}
+[debug] [2025-08-13T22:27:22.140Z] Checked if tokens are valid: true, expires at: 1755126807959
+[debug] [2025-08-13T22:27:22.141Z] Checked if tokens are valid: true, expires at: 1755126807959
+[debug] [2025-08-13T22:27:22.141Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69 [none]
+[debug] [2025-08-13T22:27:22.467Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69 200
+[debug] [2025-08-13T22:27:22.467Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/vendasdeproduto-2ab69 {"projectId":"vendasdeproduto-2ab69","projectNumber":"798297927002","displayName":"vendasdeproduto","name":"projects/vendasdeproduto-2ab69","resources":{"hostingSite":"vendasdeproduto-2ab69"},"state":"ACTIVE","etag":"1_5dd5a940-7eae-4282-bb23-63de2ad39c3f"}
+[info] i  hosting[vendasdeproduto-2ab69]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] +  hosting[vendasdeproduto-2ab69]: Local server: http://127.0.0.1:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://127.0.0.1:5000\u001b[22m\u001b[24m"}}
+[warn] !  emulators: The Emulator UI is not starting, either because none of the running emulators have a UI component or the Emulator UI cannot determine the Project ID. Pass the --project flag to specify a project. {"metadata":{"emulator":{"name":"hub"},"message":"The Emulator UI is not starting, either because none of the running emulators have a UI component or the Emulator UI cannot determine the Project ID. Pass the --project flag to specify a project."}}
+[debug] [2025-08-13T22:27:22.494Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+└─────────────────────────────────────────────────────────────┘
+
+┌──────────┬────────────────┐
+│ Emulator │ Host:Port      │
+├──────────┼────────────────┤
+│ Hosting  │ 127.0.0.1:5000 │
+└──────────┴────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
